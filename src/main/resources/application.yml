@@ -1,0 +1,10 @@
+server:
+  port: 8080
+
+spring:
+  artemis:
+    broker-url: tcp://localhost:61616
+    user: admin
+    password: admin
+  jms:
+    pub-sub-domain: false
